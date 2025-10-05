@@ -1,0 +1,12 @@
+{
+  "name": "Binancians",
+  "symbol": "BNC",
+  "type": "BEP20",
+  "decimals": 18,
+  "description": "Binancians is a community-driven token built on Binance Smart Chain.",
+  "website": "https://binancians.io",
+  "explorer": "https://bscscan.com/token/0x67d6A0F98e00e395ce745991e3F6b3E082EAfcf3",
+  "status": "active",
+  "id": "0x67d6A0F98e00e395ce745991e3F6b3E082EAfcf3",
+  "logo": "https://raw.githubusercontent.com/concato12/binancians-assets/main/blockchains/smartchain/assets/0x67d6A0F98e00e395ce745991e3F6b3E082EAfcf3/logo.png"
+}
